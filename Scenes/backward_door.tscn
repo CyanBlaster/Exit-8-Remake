@@ -1,11 +1,14 @@
 [gd_scene format=3 uid="uid://slk1v34r2vgs"]
 
 [ext_resource type="Texture2D" uid="uid://duljfnmxexywm" path="res://Sprites/icon.svg" id="1_5rxc4"]
+[ext_resource type="Script" uid="uid://dhmhfhtxs22e0" path="res://Scripts/backward_door.gd" id="1_23uuj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3yf53"]
 size = Vector2(128, 154)
 
-[node name="backward door" type="Area2D" unique_id=482739678]
+[node name="backward door" type="Area2D" unique_id=482739678 node_paths=PackedStringArray("label")]
+script = ExtResource("1_23uuj")
+label = NodePath("Label")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=319991611]
 position = Vector2(0, -13)
@@ -15,3 +18,14 @@ texture = ExtResource("1_5rxc4")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=490299410]
 position = Vector2(0, -13)
 shape = SubResource("RectangleShape2D_3yf53")
+
+[node name="Label" type="Label" parent="." unique_id=433004375]
+visible = false
+offset_left = -60.0
+offset_top = -126.0
+offset_right = 61.0
+offset_bottom = -103.0
+text = "Press E to Enter"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

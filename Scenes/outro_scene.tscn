@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cxqc8paodt7p1"]
+
+[ext_resource type="PackedScene" uid="uid://cpmed4lfbqruj" path="res://Scenes/ground.tscn" id="1_7hyi1"]
+[ext_resource type="PackedScene" uid="uid://daopahkkvjlw7" path="res://Scenes/walls.tscn" id="2_j2k1i"]
+[ext_resource type="PackedScene" uid="uid://c6cnmlh1yv224" path="res://Scenes/player.tscn" id="3_s6whm"]
+[ext_resource type="PackedScene" uid="uid://cvtsdjnlkt44b" path="res://Scenes/exit.tscn" id="4_aexed"]
+
+[node name="outro_scene" type="Node2D" unique_id=257163426]
+
+[node name="ground" parent="." unique_id=1158347359 instance=ExtResource("1_7hyi1")]
+
+[node name="Walls" parent="." unique_id=254393326 instance=ExtResource("2_j2k1i")]
+position = Vector2(-562, 90)
+
+[node name="Walls2" parent="." unique_id=1186462449 instance=ExtResource("2_j2k1i")]
+position = Vector2(3334, 80)
+
+[node name="exit" parent="." unique_id=120647744 instance=ExtResource("4_aexed")]
+position = Vector2(2539, 491)
+
+[node name="player" parent="." unique_id=2054217805 instance=ExtResource("3_s6whm")]
+position = Vector2(237, 487)
+
+[node name="Label" type="Label" parent="." unique_id=803596246]
+offset_left = 28.0
+offset_top = 379.0
+offset_right = 121.0
+offset_bottom = 424.0
+theme_override_font_sizes/font_size = 32
+text = "Exit: 8"

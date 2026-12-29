@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cdcj61mdfgvoq"]
+
+[node name="title_screen" type="Node2D" unique_id=868891059]
+
+[node name="Button" type="Button" parent="." unique_id=457157336]
+offset_left = 484.0
+offset_top = 408.0
+offset_right = 621.0
+offset_bottom = 504.0
+theme_override_font_sizes/font_size = 64
+text = "Play"
+
+[node name="Label" type="Label" parent="." unique_id=1366535504]
+offset_left = 280.0
+offset_top = 168.0
+offset_right = 823.0
+offset_bottom = 278.0
+theme_override_font_sizes/font_size = 80
+text = "Exit 8 Remake"
+horizontal_alignment = 1

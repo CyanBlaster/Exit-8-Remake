@@ -1,12 +1,17 @@
 [gd_scene format=3 uid="uid://b6nrcp34wlhqu"]
 
+[ext_resource type="Script" uid="uid://cpvpv7htp72cl" path="res://Scripts/main_hallway.gd" id="1_0rcku"]
 [ext_resource type="PackedScene" uid="uid://cpmed4lfbqruj" path="res://Scenes/ground.tscn" id="1_ivp6e"]
 [ext_resource type="PackedScene" uid="uid://daopahkkvjlw7" path="res://Scenes/walls.tscn" id="2_0rcku"]
 [ext_resource type="PackedScene" uid="uid://c6cnmlh1yv224" path="res://Scenes/player.tscn" id="3_xdyn4"]
 [ext_resource type="PackedScene" uid="uid://myl4jmwdhn66" path="res://Scenes/forward_door.tscn" id="4_itqyk"]
 [ext_resource type="PackedScene" uid="uid://slk1v34r2vgs" path="res://Scenes/backward_door.tscn" id="5_asfyx"]
 
-[node name="main_hallway" type="Node2D" unique_id=429701525]
+[node name="main_hallway" type="Node2D" unique_id=429701525 node_paths=PackedStringArray("intro_text", "tutorial_text", "tracker_text")]
+script = ExtResource("1_0rcku")
+intro_text = NodePath("Intro Text")
+tutorial_text = NodePath("Tutorial Text")
+tracker_text = NodePath("Tracker")
 
 [node name="ground" parent="." unique_id=1158347359 instance=ExtResource("1_ivp6e")]
 
@@ -16,11 +21,50 @@ position = Vector2(-570, 89)
 [node name="Walls2" parent="." unique_id=679716435 instance=ExtResource("2_0rcku")]
 position = Vector2(3297, 85)
 
-[node name="player" parent="." unique_id=2054217805 instance=ExtResource("3_xdyn4")]
-position = Vector2(565, 492)
-
 [node name="forward door" parent="." unique_id=1228677983 instance=ExtResource("4_itqyk")]
 position = Vector2(2591, 492)
 
 [node name="backward door" parent="." unique_id=482739678 instance=ExtResource("5_asfyx")]
 position = Vector2(179, 493)
+
+[node name="player" parent="." unique_id=2054217805 instance=ExtResource("3_xdyn4")]
+position = Vector2(565, 492)
+
+[node name="Intro Text" type="Label" parent="." unique_id=1029678131]
+visible = false
+offset_left = 124.0
+offset_top = 184.0
+offset_right = 396.0
+offset_bottom = 337.0
+text = "If you're reading this, 
+this is either the start of the game, 
+or you just failed miserably at
+ playing Spot the Difference.
+
+"
+horizontal_alignment = 1
+
+[node name="Tutorial Text" type="Label" parent="." unique_id=461140597]
+visible = false
+offset_left = -158.0
+offset_top = 185.0
+offset_right = 1490.0
+offset_bottom = 416.0
+text = "Brief Instructions
+
+Keep a mental picture of the room you see here. 
+Each room will show you the same room...somewhat. 
+If you see a difference however than what you remember, bolt it for the back door. 
+Otherwise, just keep going. 
+
+Be aware, anything can be an anamoly. Well, not the tutorial
+text, but you get the idea."
+horizontal_alignment = 1
+
+[node name="Tracker" type="Label" parent="." unique_id=191817746]
+offset_left = 2.0
+offset_top = 404.0
+offset_right = 76.0
+offset_bottom = 449.0
+theme_override_font_sizes/font_size = 32
+text = "Exit: "
