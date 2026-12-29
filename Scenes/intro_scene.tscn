@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://66t16lsgrjuu"]
+
+[ext_resource type="PackedScene" uid="uid://cpmed4lfbqruj" path="res://Scenes/ground.tscn" id="1_lim1r"]
+[ext_resource type="PackedScene" uid="uid://co7n1fb4wbxot" path="res://Scenes/entrance.tscn" id="2_m538q"]
+[ext_resource type="PackedScene" uid="uid://daopahkkvjlw7" path="res://Scenes/walls.tscn" id="3_m538q"]
+[ext_resource type="PackedScene" uid="uid://c6cnmlh1yv224" path="res://Scenes/player.tscn" id="4_aqy4q"]
+
+[node name="Intro_Scene" type="Node2D" unique_id=262318558]
+
+[node name="ground" parent="." unique_id=1158347359 instance=ExtResource("1_lim1r")]
+
+[node name="Entrance" parent="." unique_id=1760343896 instance=ExtResource("2_m538q")]
+position = Vector2(2267, 492)
+
+[node name="Walls" parent="." unique_id=254393326 instance=ExtResource("3_m538q")]
+position = Vector2(-581, 183)
+
+[node name="Walls2" parent="." unique_id=1395427248 instance=ExtResource("3_m538q")]
+position = Vector2(3169, 180)
+
+[node name="player" parent="." unique_id=2054217805 instance=ExtResource("4_aqy4q")]
+position = Vector2(206, 491)

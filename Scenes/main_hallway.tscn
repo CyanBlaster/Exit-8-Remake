@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://b6nrcp34wlhqu"]
+
+[ext_resource type="PackedScene" uid="uid://cpmed4lfbqruj" path="res://Scenes/ground.tscn" id="1_ivp6e"]
+[ext_resource type="PackedScene" uid="uid://daopahkkvjlw7" path="res://Scenes/walls.tscn" id="2_0rcku"]
+[ext_resource type="PackedScene" uid="uid://c6cnmlh1yv224" path="res://Scenes/player.tscn" id="3_xdyn4"]
+[ext_resource type="PackedScene" uid="uid://myl4jmwdhn66" path="res://Scenes/forward_door.tscn" id="4_itqyk"]
+[ext_resource type="PackedScene" uid="uid://slk1v34r2vgs" path="res://Scenes/backward_door.tscn" id="5_asfyx"]
+
+[node name="main_hallway" type="Node2D" unique_id=429701525]
+
+[node name="ground" parent="." unique_id=1158347359 instance=ExtResource("1_ivp6e")]
+
+[node name="Walls" parent="." unique_id=254393326 instance=ExtResource("2_0rcku")]
+position = Vector2(-570, 89)
+
+[node name="Walls2" parent="." unique_id=679716435 instance=ExtResource("2_0rcku")]
+position = Vector2(3297, 85)
+
+[node name="player" parent="." unique_id=2054217805 instance=ExtResource("3_xdyn4")]
+position = Vector2(565, 492)
+
+[node name="forward door" parent="." unique_id=1228677983 instance=ExtResource("4_itqyk")]
+position = Vector2(2591, 492)
+
+[node name="backward door" parent="." unique_id=482739678 instance=ExtResource("5_asfyx")]
+position = Vector2(179, 493)

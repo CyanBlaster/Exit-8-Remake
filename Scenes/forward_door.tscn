@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://myl4jmwdhn66"]
+
+[ext_resource type="Texture2D" uid="uid://duljfnmxexywm" path="res://Sprites/icon.svg" id="1_rah65"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3yf53"]
+size = Vector2(126, 162)
+
+[node name="forward door" type="Area2D" unique_id=1228677983]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1593117759]
+position = Vector2(0, -17)
+shape = SubResource("RectangleShape2D_3yf53")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1847323521]
+position = Vector2(0, -17)
+scale = Vector2(1, 1.265625)
+texture = ExtResource("1_rah65")
