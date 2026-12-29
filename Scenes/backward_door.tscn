@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://slk1v34r2vgs"]
 
-[ext_resource type="Texture2D" uid="uid://duljfnmxexywm" path="res://Sprites/icon.svg" id="1_5rxc4"]
 [ext_resource type="Script" uid="uid://dhmhfhtxs22e0" path="res://Scripts/backward_door.gd" id="1_23uuj"]
+[ext_resource type="Texture2D" uid="uid://by2stbmdahqid" path="res://Sprites/door.png" id="2_23uuj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3yf53"]
 size = Vector2(128, 154)
@@ -11,9 +11,9 @@ script = ExtResource("1_23uuj")
 label = NodePath("Label")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=319991611]
-position = Vector2(0, -13)
-scale = Vector2(1, 1.203125)
-texture = ExtResource("1_5rxc4")
+position = Vector2(-1.5, -13)
+scale = Vector2(4.34375, 4.75)
+texture = ExtResource("2_23uuj")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=490299410]
 position = Vector2(0, -13)

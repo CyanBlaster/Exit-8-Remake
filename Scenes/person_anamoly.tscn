@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bxcnqooikfprn"]
+
+[ext_resource type="Texture2D" uid="uid://duljfnmxexywm" path="res://Sprites/icon.svg" id="1_64u32"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3yf53"]
+size = Vector2(143, 144)
+
+[node name="Person Anamoly" type="CharacterBody2D" unique_id=1185515619]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1262602128]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_3yf53")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=261688152]
+position = Vector2(-1.66893e-06, -0.5000017)
+scale = Vector2(1.109375, 1.1328125)
+texture = ExtResource("1_64u32")

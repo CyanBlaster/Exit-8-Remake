@@ -9,10 +9,12 @@ func _process(_delta: float) -> void:
 			Global.doors += 1
 			if(Global.anamolies > 0):
 				Global.doors = 0
+				Global.anamolies = 0
 				get_tree().change_scene_to_file("res://Scenes/main_hallway.tscn")
 			elif(Global.doors == 8):
 				get_tree().change_scene_to_file("res://Scenes/outro_scene.tscn")
 			else:
+				Global.anamolies = 0
 				get_tree().change_scene_to_file("res://Scenes/main_hallway.tscn")
 
 func _on_body_entered(body: Node2D) -> void:

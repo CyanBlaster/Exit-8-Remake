@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://co7n1fb4wbxot"]
 
-[ext_resource type="Texture2D" uid="uid://duljfnmxexywm" path="res://Sprites/icon.svg" id="1_4bqal"]
 [ext_resource type="Script" uid="uid://5jhtlbfceqpa" path="res://Scripts/entrance.gd" id="1_di6hm"]
+[ext_resource type="Texture2D" uid="uid://by2stbmdahqid" path="res://Sprites/door.png" id="2_di6hm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3yf53"]
 size = Vector2(128, 181)
@@ -15,9 +15,9 @@ position = Vector2(0, -27.5)
 shape = SubResource("RectangleShape2D_3yf53")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1432629120]
-position = Vector2(0, -26.5)
-scale = Vector2(1, 1.4140625)
-texture = ExtResource("1_4bqal")
+position = Vector2(0.50000405, -27.000004)
+scale = Vector2(4.5937505, 5.625)
+texture = ExtResource("2_di6hm")
 
 [node name="Label" type="Label" parent="." unique_id=1273051110]
 visible = false

@@ -4,6 +4,10 @@
 [ext_resource type="PackedScene" uid="uid://daopahkkvjlw7" path="res://Scenes/walls.tscn" id="2_j2k1i"]
 [ext_resource type="PackedScene" uid="uid://c6cnmlh1yv224" path="res://Scenes/player.tscn" id="3_s6whm"]
 [ext_resource type="PackedScene" uid="uid://cvtsdjnlkt44b" path="res://Scenes/exit.tscn" id="4_aexed"]
+[ext_resource type="Texture2D" uid="uid://cr7udugmh0a7k" path="res://Sprites/New Piskel (12).png" id="5_j2k1i"]
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_ga617"]
+points = PackedVector2Array(0, 0, 0, 500, 500, 500, 1000, 0)
 
 [node name="outro_scene" type="Node2D" unique_id=257163426]
 
@@ -16,15 +20,28 @@ position = Vector2(-562, 90)
 position = Vector2(3334, 80)
 
 [node name="exit" parent="." unique_id=120647744 instance=ExtResource("4_aexed")]
-position = Vector2(2539, 491)
+position = Vector2(2569, -11)
 
 [node name="player" parent="." unique_id=2054217805 instance=ExtResource("3_s6whm")]
 position = Vector2(237, 487)
 
 [node name="Label" type="Label" parent="." unique_id=803596246]
-offset_left = 28.0
-offset_top = 379.0
-offset_right = 121.0
-offset_bottom = 424.0
+offset_left = 23.0
+offset_top = 56.0
+offset_right = 116.0
+offset_bottom = 101.0
+theme_override_colors/font_color = Color(0, 0.75278825, 0.19121814, 1)
 theme_override_font_sizes/font_size = 32
 text = "Exit: 8"
+
+[node name="Stairs" type="StaticBody2D" parent="." unique_id=719532304]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Stairs" unique_id=264019024]
+position = Vector2(2761, 554)
+rotation = 3.1415927
+shape = SubResource("ConvexPolygonShape2D_ga617")
+
+[node name="NewPiskel(12)" type="Sprite2D" parent="Stairs" unique_id=443959637]
+position = Vector2(2252.5, 307.24997)
+scale = Vector2(15.953125, 15.953125)
+texture = ExtResource("5_j2k1i")

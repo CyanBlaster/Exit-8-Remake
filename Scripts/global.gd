@@ -6,3 +6,4 @@ var variant = 0
 
 func _process(_delta: float) -> void:
 	variant = doors
+	

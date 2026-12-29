@@ -32,7 +32,7 @@ position = Vector2(3297, 85)
 position = Vector2(2591, 492)
 
 [node name="backward door" parent="." unique_id=482739678 instance=ExtResource("5_asfyx")]
-position = Vector2(179, 493)
+position = Vector2(158, 492)
 
 [node name="Intro Text" type="Label" parent="." unique_id=1029678131]
 offset_left = 458.0
@@ -66,10 +66,10 @@ text, but you get the idea."
 horizontal_alignment = 1
 
 [node name="Tracker" type="Label" parent="." unique_id=191817746]
-offset_left = 2.0
-offset_top = 404.0
-offset_right = 76.0
-offset_bottom = 449.0
+offset_left = 75.0
+offset_top = 166.0
+offset_right = 149.0
+offset_bottom = 211.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 32
 text = "Exit: "
