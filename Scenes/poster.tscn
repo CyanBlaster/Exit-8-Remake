@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cucioq0ed0kdy"]
+
+[ext_resource type="Script" uid="uid://dclj64lv86pir" path="res://Scripts/poster.gd" id="1_f5i7g"]
+[ext_resource type="Texture2D" uid="uid://kstjusq01txj" path="res://Sprites/poster.png" id="2_efwel"]
+[ext_resource type="Texture2D" uid="uid://cjapehvqpotsg" path="res://Sprites/poster_evil.png" id="3_dywd2"]
+
+[node name="Poster" type="Node2D" unique_id=1501587698 node_paths=PackedStringArray("normal", "anamolous")]
+script = ExtResource("1_f5i7g")
+normal = NodePath("Normal")
+anamolous = NodePath("Anamoly")
+
+[node name="Normal" type="Sprite2D" parent="." unique_id=820726964]
+position = Vector2(5.722046e-06, 3.8146973e-06)
+scale = Vector2(4.4374995, 4.4374995)
+texture = ExtResource("2_efwel")
+
+[node name="Anamoly" type="Sprite2D" parent="." unique_id=526017146]
+visible = false
+position = Vector2(1.9073486e-06, 0)
+scale = Vector2(4.375, 4.375)
+texture = ExtResource("3_dywd2")

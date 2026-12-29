@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://cdcj61mdfgvoq"]
 
+[ext_resource type="Script" uid="uid://cm6d0j2ut1okd" path="res://Scripts/title_screen.gd" id="1_klylv"]
+
 [node name="title_screen" type="Node2D" unique_id=868891059]
+script = ExtResource("1_klylv")
 
 [node name="Button" type="Button" parent="." unique_id=457157336]
 offset_left = 484.0
@@ -18,3 +21,5 @@ offset_bottom = 278.0
 theme_override_font_sizes/font_size = 80
 text = "Exit 8 Remake"
 horizontal_alignment = 1
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

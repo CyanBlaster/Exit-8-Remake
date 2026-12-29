@@ -3,15 +3,22 @@
 [ext_resource type="Script" uid="uid://cpvpv7htp72cl" path="res://Scripts/main_hallway.gd" id="1_0rcku"]
 [ext_resource type="PackedScene" uid="uid://cpmed4lfbqruj" path="res://Scenes/ground.tscn" id="1_ivp6e"]
 [ext_resource type="PackedScene" uid="uid://daopahkkvjlw7" path="res://Scenes/walls.tscn" id="2_0rcku"]
+[ext_resource type="Texture2D" uid="uid://d34g4p3irwxep" path="res://Sprites/train station.png" id="2_xdyn4"]
 [ext_resource type="PackedScene" uid="uid://c6cnmlh1yv224" path="res://Scenes/player.tscn" id="3_xdyn4"]
 [ext_resource type="PackedScene" uid="uid://myl4jmwdhn66" path="res://Scenes/forward_door.tscn" id="4_itqyk"]
 [ext_resource type="PackedScene" uid="uid://slk1v34r2vgs" path="res://Scenes/backward_door.tscn" id="5_asfyx"]
+[ext_resource type="PackedScene" uid="uid://cucioq0ed0kdy" path="res://Scenes/poster.tscn" id="8_itqyk"]
 
 [node name="main_hallway" type="Node2D" unique_id=429701525 node_paths=PackedStringArray("intro_text", "tutorial_text", "tracker_text")]
 script = ExtResource("1_0rcku")
 intro_text = NodePath("Intro Text")
 tutorial_text = NodePath("Tutorial Text")
 tracker_text = NodePath("Tracker")
+
+[node name="TrainStation" type="Sprite2D" parent="." unique_id=279795071]
+position = Vector2(1369, 253)
+scale = Vector2(21.05469, 21.05469)
+texture = ExtResource("2_xdyn4")
 
 [node name="ground" parent="." unique_id=1158347359 instance=ExtResource("1_ivp6e")]
 
@@ -27,15 +34,12 @@ position = Vector2(2591, 492)
 [node name="backward door" parent="." unique_id=482739678 instance=ExtResource("5_asfyx")]
 position = Vector2(179, 493)
 
-[node name="player" parent="." unique_id=2054217805 instance=ExtResource("3_xdyn4")]
-position = Vector2(565, 492)
-
 [node name="Intro Text" type="Label" parent="." unique_id=1029678131]
-visible = false
-offset_left = 124.0
-offset_top = 184.0
-offset_right = 396.0
-offset_bottom = 337.0
+offset_left = 458.0
+offset_top = 238.0
+offset_right = 730.0
+offset_bottom = 391.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "If you're reading this, 
 this is either the start of the game, 
 or you just failed miserably at
@@ -45,11 +49,11 @@ or you just failed miserably at
 horizontal_alignment = 1
 
 [node name="Tutorial Text" type="Label" parent="." unique_id=461140597]
-visible = false
-offset_left = -158.0
-offset_top = 185.0
-offset_right = 1490.0
-offset_bottom = 416.0
+offset_left = 368.0
+offset_top = 163.0
+offset_right = 2016.0
+offset_bottom = 394.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Brief Instructions
 
 Keep a mental picture of the room you see here. 
@@ -66,5 +70,12 @@ offset_left = 2.0
 offset_top = 404.0
 offset_right = 76.0
 offset_bottom = 449.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 32
 text = "Exit: "
+
+[node name="Poster" parent="." unique_id=1501587698 instance=ExtResource("8_itqyk")]
+position = Vector2(2273, 296)
+
+[node name="player" parent="." unique_id=2054217805 instance=ExtResource("3_xdyn4")]
+position = Vector2(565, 492)

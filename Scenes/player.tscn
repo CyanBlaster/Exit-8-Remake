@@ -4,15 +4,24 @@
 [ext_resource type="Texture2D" uid="uid://duljfnmxexywm" path="res://Sprites/icon.svg" id="2_cvnsp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3yf53"]
-size = Vector2(126, 126)
+size = Vector2(126, 279)
 
 [node name="player" type="CharacterBody2D" unique_id=2054217805]
 script = ExtResource("1_cvnsp")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1521337739]
+position = Vector2(0, -76.5)
 shape = SubResource("RectangleShape2D_3yf53")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1502981523]
+position = Vector2(0, -146)
+scale = Vector2(1, 1.09375)
+texture = ExtResource("2_cvnsp")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=968545782]
+position = Vector2(0, -6)
+scale = Vector2(1, 1.09375)
 texture = ExtResource("2_cvnsp")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=872477787]
+position = Vector2(0, -239)
