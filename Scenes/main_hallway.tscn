@@ -8,6 +8,8 @@
 [ext_resource type="PackedScene" uid="uid://myl4jmwdhn66" path="res://Scenes/forward_door.tscn" id="4_itqyk"]
 [ext_resource type="PackedScene" uid="uid://slk1v34r2vgs" path="res://Scenes/backward_door.tscn" id="5_asfyx"]
 [ext_resource type="PackedScene" uid="uid://cucioq0ed0kdy" path="res://Scenes/poster.tscn" id="8_itqyk"]
+[ext_resource type="PackedScene" uid="uid://bxcnqooikfprn" path="res://Scenes/person_anamoly.tscn" id="9_asfyx"]
+[ext_resource type="PackedScene" uid="uid://dfjqeofxu03oc" path="res://Scenes/audio_anamoly.tscn" id="10_0mbu2"]
 
 [node name="main_hallway" type="Node2D" unique_id=429701525 node_paths=PackedStringArray("intro_text", "tutorial_text", "tracker_text")]
 script = ExtResource("1_0rcku")
@@ -29,16 +31,16 @@ position = Vector2(-570, 89)
 position = Vector2(3297, 85)
 
 [node name="forward door" parent="." unique_id=1228677983 instance=ExtResource("4_itqyk")]
-position = Vector2(2591, 492)
+position = Vector2(2471, 495)
 
 [node name="backward door" parent="." unique_id=482739678 instance=ExtResource("5_asfyx")]
-position = Vector2(158, 492)
+position = Vector2(100, 489)
 
 [node name="Intro Text" type="Label" parent="." unique_id=1029678131]
-offset_left = 458.0
-offset_top = 238.0
-offset_right = 730.0
-offset_bottom = 391.0
+offset_left = 806.0
+offset_top = 233.0
+offset_right = 1078.0
+offset_bottom = 386.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "If you're reading this, 
 this is either the start of the game, 
@@ -49,10 +51,10 @@ or you just failed miserably at
 horizontal_alignment = 1
 
 [node name="Tutorial Text" type="Label" parent="." unique_id=461140597]
-offset_left = 368.0
-offset_top = 163.0
-offset_right = 2016.0
-offset_bottom = 394.0
+offset_left = 814.0
+offset_top = 154.0
+offset_right = 2462.0
+offset_bottom = 385.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Brief Instructions
 
@@ -66,10 +68,10 @@ text, but you get the idea."
 horizontal_alignment = 1
 
 [node name="Tracker" type="Label" parent="." unique_id=191817746]
-offset_left = 75.0
-offset_top = 166.0
-offset_right = 149.0
-offset_bottom = 211.0
+offset_left = 138.0
+offset_top = 63.0
+offset_right = 212.0
+offset_bottom = 108.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 32
 text = "Exit: "
@@ -79,3 +81,8 @@ position = Vector2(2273, 296)
 
 [node name="player" parent="." unique_id=2054217805 instance=ExtResource("3_xdyn4")]
 position = Vector2(565, 492)
+
+[node name="Person Anamoly" parent="." unique_id=1185515619 instance=ExtResource("9_asfyx")]
+position = Vector2(2077, 477)
+
+[node name="Audio Anamoly" parent="." unique_id=1648166089 instance=ExtResource("10_0mbu2")]

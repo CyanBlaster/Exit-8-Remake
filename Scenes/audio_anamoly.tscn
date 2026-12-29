@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dfjqeofxu03oc"]
+
+[ext_resource type="AudioStream" uid="uid://qrswytlux072" path="res://Audio/rick-roll_B9ZrDk1.mp3" id="1_k4yu8"]
+[ext_resource type="Script" uid="uid://jikwl36kqvop" path="res://Scripts/audio_anamoly.gd" id="1_sb3a8"]
+
+[node name="Audio Anamoly" type="Node2D" unique_id=1648166089 node_paths=PackedStringArray("audio")]
+script = ExtResource("1_sb3a8")
+audio = NodePath("AudioStreamPlayer")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=115713405]
+stream = ExtResource("1_k4yu8")

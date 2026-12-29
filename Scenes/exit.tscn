@@ -4,27 +4,26 @@
 [ext_resource type="Texture2D" uid="uid://by2stbmdahqid" path="res://Sprites/door.png" id="2_ljsmn"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_24kvk"]
-size = Vector2(127, 150)
+size = Vector2(272, 375)
 
 [node name="exit" type="Area2D" unique_id=120647744 node_paths=PackedStringArray("label")]
 script = ExtResource("1_24kvk")
 label = NodePath("Label")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=893698432]
-position = Vector2(-0.5, -12)
+position = Vector2(68, -124.5)
 shape = SubResource("RectangleShape2D_24kvk")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=678534937]
-position = Vector2(-1.0000021, -11.500002)
-scale = Vector2(4.5, 4.71875)
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1831657166]
+position = Vector2(68.00001, -124)
+scale = Vector2(9.59375, 11.747448)
 texture = ExtResource("2_ljsmn")
 
 [node name="Label" type="Label" parent="." unique_id=1700330316]
-visible = false
-offset_left = -81.0
-offset_top = -145.0
-offset_right = 85.0
-offset_bottom = -96.0
+offset_left = -12.0
+offset_top = -378.0
+offset_right = 154.0
+offset_bottom = -329.0
 text = "Press E to escape this
 god foresaken place"
 horizontal_alignment = 1

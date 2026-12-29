@@ -4,27 +4,27 @@
 [ext_resource type="Texture2D" uid="uid://by2stbmdahqid" path="res://Sprites/door.png" id="2_di6hm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3yf53"]
-size = Vector2(128, 181)
+size = Vector2(274, 378)
 
 [node name="Entrance" type="Area2D" unique_id=1760343896 node_paths=PackedStringArray("label")]
 script = ExtResource("1_di6hm")
 label = NodePath("Label")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=94123608]
-position = Vector2(0, -27.5)
+position = Vector2(80, -126)
 shape = SubResource("RectangleShape2D_3yf53")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1432629120]
-position = Vector2(0.50000405, -27.000004)
-scale = Vector2(4.5937505, 5.625)
+position = Vector2(80.5, -124.95917)
+scale = Vector2(9.59375, 11.747448)
 texture = ExtResource("2_di6hm")
 
 [node name="Label" type="Label" parent="." unique_id=1273051110]
 visible = false
-offset_left = -59.0
-offset_top = -156.0
-offset_right = 62.0
-offset_bottom = -133.0
+offset_left = 18.0
+offset_top = -364.0
+offset_right = 139.0
+offset_bottom = -341.0
 text = "Press E to Enter"
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
