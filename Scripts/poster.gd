@@ -5,7 +5,7 @@ var anamoly = false
 @export var anamolous : Sprite2D
 
 func _ready() -> void:
-	if(Global.variant == 2 or Global.variant == 6):
+	if(Global.variant == 2):
 		anamoly = true
 	
 	if(anamoly):

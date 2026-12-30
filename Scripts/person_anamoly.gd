@@ -4,7 +4,7 @@ const SPEED = 300.0
 
 func _ready() -> void:
 	hide()
-	if(Global.variant == 3 or Global.variant == 7):
+	if(Global.variant == 3):
 		show()
 		Global.anamolies += 1
 	else:

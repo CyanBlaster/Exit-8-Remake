@@ -1,20 +1,20 @@
 [gd_scene format=3 uid="uid://cpmed4lfbqruj"]
 
-[ext_resource type="Texture2D" uid="uid://duljfnmxexywm" path="res://Sprites/icon.svg" id="1_yh8r4"]
+[ext_resource type="Texture2D" uid="uid://dhv0yam6cxwt7" path="res://Sprites/floor.png" id="1_688p1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3yf53"]
-size = Vector2(4017, 440)
+size = Vector2(4017, 395)
 
 [node name="ground" type="Node2D" unique_id=1158347359]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=597634949]
-position = Vector2(1347.5, 773)
-scale = Vector2(31.38281, 3.40625)
-texture = ExtResource("1_yh8r4")
+position = Vector2(1347.0001, 777)
+scale = Vector2(41.833336, 13.624999)
+texture = ExtResource("1_688p1")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2147071425]
 visibility_layer = 5
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1295808482]
-position = Vector2(1347.5, 776)
+position = Vector2(1352, 789.5)
 shape = SubResource("RectangleShape2D_3yf53")

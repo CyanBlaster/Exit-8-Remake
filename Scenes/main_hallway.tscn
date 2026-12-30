@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://cucioq0ed0kdy" path="res://Scenes/poster.tscn" id="8_itqyk"]
 [ext_resource type="PackedScene" uid="uid://bxcnqooikfprn" path="res://Scenes/person_anamoly.tscn" id="9_asfyx"]
 [ext_resource type="PackedScene" uid="uid://dfjqeofxu03oc" path="res://Scenes/audio_anamoly.tscn" id="10_0mbu2"]
+[ext_resource type="PackedScene" uid="uid://dm65ty74u546w" path="res://Scenes/sign.tscn" id="11_rref6"]
 
 [node name="main_hallway" type="Node2D" unique_id=429701525 node_paths=PackedStringArray("intro_text", "tutorial_text", "tracker_text")]
 script = ExtResource("1_0rcku")
@@ -34,7 +35,7 @@ position = Vector2(3297, 85)
 position = Vector2(2471, 495)
 
 [node name="backward door" parent="." unique_id=482739678 instance=ExtResource("5_asfyx")]
-position = Vector2(100, 489)
+position = Vector2(99, 498)
 
 [node name="Intro Text" type="Label" parent="." unique_id=1029678131]
 offset_left = 806.0
@@ -51,13 +52,12 @@ or you just failed miserably at
 horizontal_alignment = 1
 
 [node name="Tutorial Text" type="Label" parent="." unique_id=461140597]
-offset_left = 814.0
-offset_top = 154.0
-offset_right = 2462.0
-offset_bottom = 385.0
+offset_left = 1300.0
+offset_top = 190.0
+offset_right = 1944.0
+offset_bottom = 421.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Brief Instructions
-
 Keep a mental picture of the room you see here. 
 Each room will show you the same room...somewhat. 
 If you see a difference however than what you remember, bolt it for the back door. 
@@ -68,21 +68,24 @@ text, but you get the idea."
 horizontal_alignment = 1
 
 [node name="Tracker" type="Label" parent="." unique_id=191817746]
-offset_left = 138.0
-offset_top = 63.0
-offset_right = 212.0
-offset_bottom = 108.0
+offset_left = 99.0
+offset_top = 39.0
+offset_right = 210.0
+offset_bottom = 106.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 48
 text = "Exit: "
 
 [node name="Poster" parent="." unique_id=1501587698 instance=ExtResource("8_itqyk")]
 position = Vector2(2273, 296)
 
 [node name="player" parent="." unique_id=2054217805 instance=ExtResource("3_xdyn4")]
-position = Vector2(565, 492)
+position = Vector2(180, 488)
 
 [node name="Person Anamoly" parent="." unique_id=1185515619 instance=ExtResource("9_asfyx")]
 position = Vector2(2077, 477)
 
 [node name="Audio Anamoly" parent="." unique_id=1648166089 instance=ExtResource("10_0mbu2")]
+
+[node name="sign" parent="." unique_id=204480422 instance=ExtResource("11_rref6")]
+position = Vector2(1357, -88)

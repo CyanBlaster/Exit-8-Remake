@@ -1,25 +1,49 @@
 [gd_scene format=3 uid="uid://cdcj61mdfgvoq"]
 
 [ext_resource type="Script" uid="uid://cm6d0j2ut1okd" path="res://Scripts/title_screen.gd" id="1_klylv"]
+[ext_resource type="Texture2D" uid="uid://d34g4p3irwxep" path="res://Sprites/train station.png" id="2_4gxqj"]
+[ext_resource type="AudioStream" uid="uid://b1627nx434y0" path="res://Audio/Main Theme - The Exit 8 [Di1wFLFxIK8].mp3" id="2_p3fck"]
+[ext_resource type="Texture2D" uid="uid://dbo46oamci5ro" path="res://Sprites/title.png" id="4_55kwv"]
+[ext_resource type="Texture2D" uid="uid://di78tup75njfb" path="res://Sprites/sign.png" id="5_12m1t"]
 
 [node name="title_screen" type="Node2D" unique_id=868891059]
 script = ExtResource("1_klylv")
 
+[node name="TrainStation" type="Sprite2D" parent="." unique_id=727009177]
+position = Vector2(612, 212)
+scale = Vector2(20.860985, 17.78125)
+texture = ExtResource("2_4gxqj")
+
 [node name="Button" type="Button" parent="." unique_id=457157336]
-offset_left = 484.0
-offset_top = 408.0
-offset_right = 621.0
-offset_bottom = 504.0
+offset_left = 526.0
+offset_top = 350.0
+offset_right = 663.0
+offset_bottom = 446.0
 theme_override_font_sizes/font_size = 64
 text = "Play"
 
-[node name="Label" type="Label" parent="." unique_id=1366535504]
-offset_left = 280.0
-offset_top = 168.0
-offset_right = 823.0
-offset_bottom = 278.0
-theme_override_font_sizes/font_size = 80
-text = "Exit 8 Remake"
+[node name="Label2" type="Label" parent="." unique_id=272278647]
+offset_left = 620.0
+offset_top = 457.0
+offset_right = 1163.0
+offset_bottom = 567.0
+theme_override_font_sizes/font_size = 32
+text = "Now Playing - Exit 8: Main Theme"
 horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1177638979]
+stream = ExtResource("2_p3fck")
+autoplay = true
+
+[node name="Title" type="Sprite2D" parent="." unique_id=1895735217]
+position = Vector2(592, 242)
+scale = Vector2(4.46875, 4.46875)
+texture = ExtResource("4_55kwv")
+
+[node name="Sign" type="Sprite2D" parent="." unique_id=356942718]
+position = Vector2(638.00006, -49)
+scale = Vector2(8.078125, 8.078125)
+texture = ExtResource("5_12m1t")
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

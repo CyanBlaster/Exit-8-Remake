@@ -1,23 +1,25 @@
 [gd_scene format=3 uid="uid://c6cnmlh1yv224"]
 
 [ext_resource type="Script" uid="uid://rgqmxlvd7rpu" path="res://Scripts/player.gd" id="1_cvnsp"]
-[ext_resource type="Texture2D" uid="uid://bqvatwo7gylpu" path="res://Sprites/New Piskel (13).png" id="2_cvnsp"]
+[ext_resource type="Texture2D" uid="uid://bqvatwo7gylpu" path="res://Sprites/player.png" id="2_cvnsp"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_3yf53"]
-size = Vector2(126, 279)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cvnsp"]
+radius = 49.0
+height = 275.0
 
-[node name="player" type="CharacterBody2D" unique_id=2054217805]
+[node name="player" type="CharacterBody2D" unique_id=2054217805 node_paths=PackedStringArray("sprite")]
 platform_floor_layers = 4294901764
 script = ExtResource("1_cvnsp")
+sprite = NodePath("Sprite")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1521337739]
-position = Vector2(0, -76.5)
-shape = SubResource("RectangleShape2D_3yf53")
+position = Vector2(-1, -75)
+shape = SubResource("CapsuleShape2D_cvnsp")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=872477787]
 position = Vector2(0, -239)
 
-[node name="NewPiskel(13)" type="Sprite2D" parent="." unique_id=1663944058]
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1663944058]
 position = Vector2(-3, -76)
 scale = Vector2(5.8125, 5.8125)
 texture = ExtResource("2_cvnsp")

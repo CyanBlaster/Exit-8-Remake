@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dm65ty74u546w"]
+
+[ext_resource type="Script" uid="uid://bf48gjuoj4pfq" path="res://Scripts/sign.gd" id="1_fmf1u"]
+[ext_resource type="Texture2D" uid="uid://di78tup75njfb" path="res://Sprites/sign.png" id="2_hqvqy"]
+[ext_resource type="Texture2D" uid="uid://b88rgdbqrnfbq" path="res://Sprites/sign_anamoly.png" id="3_6c32n"]
+
+[node name="sign" type="Node2D" unique_id=204480422 node_paths=PackedStringArray("normal", "anamolous")]
+script = ExtResource("1_fmf1u")
+normal = NodePath("Normal")
+anamolous = NodePath("Anamoly")
+
+[node name="Normal" type="Sprite2D" parent="." unique_id=1782822867]
+position = Vector2(-1.9999998, 0)
+scale = Vector2(8.460513, 8.59375)
+texture = ExtResource("2_hqvqy")
+
+[node name="Anamoly" type="Sprite2D" parent="." unique_id=638767559]
+position = Vector2(-3, -2)
+scale = Vector2(8.5, 8.5)
+texture = ExtResource("3_6c32n")
