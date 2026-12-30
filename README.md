@@ -4,3 +4,18 @@ Getting off the subway, you try to leave for the exit through the hallway...
 
 wait why the fuck is it looping?
 
+# Game Objective
+
+Using your spot the difference skills, keep going down the path if you don't seem any anomalies, but if you do...
+book it for the back, mate.
+
+Do this 8 times and you get to go home and not rot in an endless hallway!
+
+
+# Controls
+Use Arrow Keys to Move.
+Space to Jump.
+E to Open Doors.
+
+
+**No AI was used in the making of this game.**
