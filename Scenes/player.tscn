@@ -2,15 +2,17 @@
 
 [ext_resource type="Script" uid="uid://rgqmxlvd7rpu" path="res://Scripts/player.gd" id="1_cvnsp"]
 [ext_resource type="Texture2D" uid="uid://bqvatwo7gylpu" path="res://Sprites/player.png" id="2_cvnsp"]
+[ext_resource type="AudioStream" uid="uid://b68iyccfabdoo" path="res://Audio/00_jump.mp3" id="3_6t5aa"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cvnsp"]
 radius = 49.0
 height = 275.0
 
-[node name="player" type="CharacterBody2D" unique_id=2054217805 node_paths=PackedStringArray("sprite")]
+[node name="player" type="CharacterBody2D" unique_id=2054217805 node_paths=PackedStringArray("sprite", "sound_effect")]
 platform_floor_layers = 4294901764
 script = ExtResource("1_cvnsp")
 sprite = NodePath("Sprite")
+sound_effect = NodePath("AudioStreamPlayer")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1521337739]
 position = Vector2(-1, -75)
@@ -23,3 +25,6 @@ position = Vector2(0, -239)
 position = Vector2(-3, -76)
 scale = Vector2(5.8125, 5.8125)
 texture = ExtResource("2_cvnsp")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=477219540]
+stream = ExtResource("3_6t5aa")

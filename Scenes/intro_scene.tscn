@@ -1,12 +1,18 @@
 [gd_scene format=3 uid="uid://66t16lsgrjuu"]
 
 [ext_resource type="Texture2D" uid="uid://dvumlubpdqogf" path="res://Sprites/station.png" id="1_aqy4q"]
+[ext_resource type="Texture2D" uid="uid://by2stbmdahqid" path="res://Sprites/door.png" id="1_hq3du"]
 [ext_resource type="PackedScene" uid="uid://cpmed4lfbqruj" path="res://Scenes/ground.tscn" id="1_lim1r"]
 [ext_resource type="PackedScene" uid="uid://co7n1fb4wbxot" path="res://Scenes/entrance.tscn" id="2_m538q"]
 [ext_resource type="PackedScene" uid="uid://daopahkkvjlw7" path="res://Scenes/walls.tscn" id="3_m538q"]
 [ext_resource type="PackedScene" uid="uid://c6cnmlh1yv224" path="res://Scenes/player.tscn" id="4_aqy4q"]
 
 [node name="Intro_Scene" type="Node2D" unique_id=262318558]
+
+[node name="Door" type="Sprite2D" parent="." unique_id=762549411]
+position = Vector2(1206, -429)
+scale = Vector2(224.15623, 224.15623)
+texture = ExtResource("1_hq3du")
 
 [node name="Station" type="Sprite2D" parent="." unique_id=257365811]
 position = Vector2(1301, 366)
@@ -19,10 +25,10 @@ texture = ExtResource("1_aqy4q")
 position = Vector2(1833, 497)
 
 [node name="Walls" parent="." unique_id=254393326 instance=ExtResource("3_m538q")]
-position = Vector2(-581, 183)
+position = Vector2(-568, 114)
 
 [node name="Walls2" parent="." unique_id=1395427248 instance=ExtResource("3_m538q")]
-position = Vector2(3169, 180)
+position = Vector2(3174, 116)
 
 [node name="player" parent="." unique_id=2054217805 instance=ExtResource("4_aqy4q")]
 position = Vector2(206, 491)

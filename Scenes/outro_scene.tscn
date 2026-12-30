@@ -25,10 +25,10 @@ position = Vector2(2663, 187)
 rotation = 3.1415927
 
 [node name="Walls" parent="." unique_id=254393326 instance=ExtResource("2_j2k1i")]
-position = Vector2(-562, 90)
+position = Vector2(-565, 96)
 
 [node name="Walls2" parent="." unique_id=1186462449 instance=ExtResource("2_j2k1i")]
-position = Vector2(3334, 80)
+position = Vector2(3327, 98)
 
 [node name="exit" parent="." unique_id=120647744 instance=ExtResource("4_aexed")]
 position = Vector2(2476, -9)

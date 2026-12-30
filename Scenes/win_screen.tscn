@@ -1,13 +1,36 @@
 [gd_scene format=3 uid="uid://b0mn01s5x5ecb"]
 
+[ext_resource type="Texture2D" uid="uid://63cmskralo84" path="res://Sprites/exit_station.png" id="1_a00f1"]
+[ext_resource type="AudioStream" uid="uid://bjvibdemwh7jd" path="res://Audio/super-mario-world-stage-clear-sound.mp3" id="2_awi1s"]
+
 [node name="Win Screen" type="Node2D" unique_id=684852200]
 
+[node name="ExitStation" type="Sprite2D" parent="." unique_id=1047722430]
+position = Vector2(545, 296)
+scale = Vector2(12.906251, 12.906251)
+texture = ExtResource("1_a00f1")
+
 [node name="Label" type="Label" parent="." unique_id=2085689677]
-offset_left = 400.0
-offset_top = 126.0
-offset_right = 762.0
-offset_bottom = 462.0
+offset_left = 325.0
+offset_top = 114.0
+offset_right = 830.0
+offset_bottom = 450.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
 theme_override_font_sizes/font_size = 80
-text = "You Win!
+text = "You Escaped!
 
 Yippee :D"
+horizontal_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=911294750]
+stream = ExtResource("2_awi1s")
+autoplay = true
+
+[node name="Label2" type="Label" parent="." unique_id=965298813]
+offset_left = 339.0
+offset_top = 570.0
+offset_right = 810.0
+offset_bottom = 615.0
+theme_override_colors/font_color = Color(0.09803922, 0.22352941, 1, 1)
+theme_override_font_sizes/font_size = 32
+text = "I hoped you like me silly game!"
