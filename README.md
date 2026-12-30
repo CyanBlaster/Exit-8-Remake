@@ -14,7 +14,7 @@ book it for the back, mate.
 
 Do this 8 times and you get to go home and not rot in an endless hallway!
 
-**I don't know why people keep asking me to run it locally, just run the game on a decent-working computer and you're good to go. No download needed.**
+**PLEASE READ: I don't know why people keep asking me to run it locally, just run the game on a decent-working computer and you're good to go. No download needed.**
 
 # Controls
 Use Arrow Keys to Move.
