@@ -2,6 +2,9 @@
 
 Getting off the subway, you try to leave for the exit through the hallway...
 
+<img width="984" height="542" alt="image" src="https://github.com/user-attachments/assets/ac9e7353-c628-408d-b169-dbc0c77f9218" />
+
+
 wait why the fuck is it looping?
 
 # Game Objective
