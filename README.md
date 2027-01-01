@@ -9,12 +9,13 @@ wait why the fuck is it looping?
 
 # Game Objective
 
-Using your spot the difference skills, keep going down the path if you don't seem any anomalies, but if you do...
-book it for the back, mate.
+At the start of the game, analyze the room you're in very clearly and carefully. Afterwards, as the room loops, keep your eyes peeled for any differences, or should
+I say, anomalies. You don't see any? Keep going forward? But if you see something that shouldn't be there? Skedaddle for the back, mate.
 
-Do this 8 times and you get to go home and not rot in an endless hallway!
+Repeat this cycle 8 times, and you'll get to go home! If not? Well, good luck making a living in an endless looping hallway...
 
 **PLEASE READ: I don't know why people keep asking me to run it locally, just run the game on a decent-working computer and you're good to go. No download needed.**
+Itch.io link: https://cyanblaster.itch.io/exit-8-remake 
 
 # Controls
 Use Arrow Keys to Move.
